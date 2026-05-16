@@ -7,7 +7,7 @@
     Camera-agnostic perception package for Piper Studio.
     Starts with AprilTag detection and pose publication.
   </description>
-  <maintainer email="maintainer@agilexrobotics.com">Agilex Robotics</maintainer>
+  <maintainer email="mung@zhaw.ch">Charith Munasinghe</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
