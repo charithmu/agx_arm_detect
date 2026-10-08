@@ -4,7 +4,7 @@
 
 ## Design Goals
 
-- Consume the standardized camera interface from `agx_arm_eyes`, not camera-vendor-specific topics.
+- Consume the standardized camera interface from `agx_arm_wristcam`, not camera-vendor-specific topics.
 - Start with AprilTag detection and tag-pose publication.
 - Publish outputs in standard ROS topics and TF so downstream logic can stay decoupled from the detector implementation.
 - Support wrist-mounted cameras first, then fixed cameras without breaking the interface.

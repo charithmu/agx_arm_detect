@@ -6,7 +6,7 @@ path is end-to-end stable. New modes should be added additively under the same
 `/detections/<mode>` namespace rather than reworking these constants.
 """
 
-# AprilTag detectors require a rectified image. `agx_arm_eyes` is responsible
+# AprilTag detectors require a rectified image. `agx_arm_wristcam` is responsible
 # for either publishing `image_rect` directly or inserting an image_proc chain
 # under the standard wrist camera namespace.
 DEFAULT_INPUT_TOPICS = {
